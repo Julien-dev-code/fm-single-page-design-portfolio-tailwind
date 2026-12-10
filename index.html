@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend Mentor | Single-page design portfolio Tailwind</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+ 
+</head>
+<body>
+ <header>
+  <div class="container">
+    <div class="header">
+        <img src="assets/logo.svg" alt="">
+        <button class="btn btn-primary">
+            Free Consultation
+        </button>
+    </div>
+  </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="container">
+          <h1>Design solutions made easy</h1>
+          <p class="hero__text">
+            With over ten years of experience in various design disciplines, 
+            I’m your one-stop shop for your design needs.
+          </p>
+      </div>
+    </section>
+
+    <section class="services">
+      <div class="container">
+        <div class="services__grid">
+
+          <div class="services__item services__item--graphic card card--graphic">
+            <h2 class="card__title">Graphic Design</h2>
+          </div>
+
+          <div class="services__item services__item--ui-ux card card--ui-ux">
+            <h2 class="card__title">UI/UX</h2>
+          </div>
+
+          <div class="services__item services__item--apps card card--apps">
+            <h2 class="card__title">Apps</h2>
+          </div>
+
+          <div class="services__item services__item--illustrations card card--illustrations">
+            <h2 class="card__title">Illustrations</h2>
+          </div>
+
+          <div class="services__item services__item--photography card card--photography">
+            <h2 class="card__title">Photography</h2>
+          </div>
+
+          <div class="services__item services__item--motion card card--motion-graphics">
+            <h2 class="card__title">Motion Graphics</h2>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+
+        <div class="about-wrapper">
+
+          <div class="about__photo-container">
+            <img class="about__photo" src="assets/image-amy.webp" alt="">
+          </div>
+
+          <div class="about__content-wrapper">
+            <h2 class="about__title">I’m Amy, and I’d love to work on your next project</h2>
+            <p class="about__text">
+              I love working with others to create beautiful design solutions. 
+              I’ve designed everything from brand illustrations to complete mobile apps.
+              I’m also handy with a camera!
+            </p>
+            <button class="btn btn-secondary">
+                Free Consultation
+            </button>
+          </div>
+
+        </div>
+
+    </section>
+
+    <section class="carousel">
+      <h2 class="carousel__title">My Work</h2>
+
+        <div class="carousel__track">
+
+          <div class="carousel__slide">
+            <img class="carousel__image" src="assets/image-slide-1.jpg" alt="">
+          </div>
+
+          <div class="carousel__slide">
+            <img class="carousel__image" src="assets/image-slide-2.jpg" alt="">
+          </div>
+
+          <div class="carousel__slide">
+            <img class="carousel__image" src="assets/image-slide-3.jpg" alt="">
+          </div>
+
+          <div class="carousel__slide">
+            <img class="carousel__image" src="assets/image-slide-4.jpg" alt="">
+          </div>
+
+          <div class="carousel__slide">
+            <img class="carousel__image" src="assets/image-slide-5.jpg" alt="">
+          </div>
+          
+        </div>
+        <div class="carousel__controls">
+          <button class="carousel__control carousel__control--prev" type="button" aria-label="Diapositive précédente">
+            <img class="carousel__control-icon" src="assets/icon-arrow-left.svg" alt="">
+          </button>
+          <button class="carousel__control carousel__control--next" type="button" aria-label="Diapositive suivante">
+            <img class="carousel__control-icon" src="assets/icon-arrow-right.svg" alt="">
+          </button>
+        </div>
+    </section>
+
+    <section class="cta">
+      <div class="container">
+        <div class="cta__card">
+          <div class="cta__body">
+            <h2 class="cta__title">Book a call with me</h2>
+            <p class="cta__text">I’d love to have a chat to see how I can help you. 
+              The best first step is for us to discuss your project during a free consultation. 
+              Then we can move forward from there.
+            </p>
+          </div>
+        
+            <button class="btn btn-secondary cta__button">
+                Free Consultation
+            </button>
+          
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer">
+          <img src="assets/logo.svg" alt="">
+          <button class="btn btn-primary">
+              Free Consultation
+          </button>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html> 
