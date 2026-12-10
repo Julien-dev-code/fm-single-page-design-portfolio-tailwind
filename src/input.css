@@ -1,1 +1,29 @@
 @import "tailwindcss";
+
+@theme {
+  /* Couleurs */
+  --color-neutral-0: #FFFFFF;
+  --color-neutral-200: #FFF7F0;
+  --color-neutral-400: #6A6662;
+  --color-neutral-900: #030303;
+  --color-light-red: #E16B5B;
+  --color-galactic-blue: #755CDE;
+  --color-summer-yellow: #F6A560;
+  --color-brand-pink: #F39E9E;
+  --color-brand-cyan: #61C4B7;
+  --color-dark-purple: #552049;
+
+  /* Police */
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+
+  /* Tailles */
+  --text-900: 3.5rem;
+  --text-800: 2.5rem;
+  --text-700: 1.5rem;
+  --text-600: 1.125rem;
+  --text-500: 1rem;
+
+  /* Interlignes */
+  --leading-base: 1.3;
+  
+}
